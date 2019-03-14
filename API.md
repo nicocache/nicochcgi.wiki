@@ -43,8 +43,8 @@
 | recorded_channels[n].videos[m].player_url_channel | HTML 5拡張プレイヤーのURL (相対アドレス)<br />連続再生やコメント一覧表示が可能です |
 | recorded_channels[n].videos[m].comment_url | コメントプロキシのURL (相対アドレス)<br />ニコニコ公式から取得しても構いません。 |
 | recording_channels[] | キャッシュ予約中のチャンネル一覧 |
-| recording_channels[].channel_url | チャンネルURL<br />削除要求の際キーになります。 |
-| recording_channels[].channel_id | チャンネルID |
+| recording_channels[n].channel_url | チャンネルURL<br />削除要求の際キーになります。 |
+| recording_channels[n].channel_id | チャンネルID |
 
 # 利用例
 index.htmlはこちらのAPIを使っています。  
